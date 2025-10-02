@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\koders\android\build\windows\x64\CMakeFiles\c6bac9388d2d2a1fd3de7e53b949ef53\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8A2E0D42-DA76-34DC-A118-7D1BF0D133CB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

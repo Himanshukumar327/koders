@@ -1,0 +1,294 @@
+{
+  "project_info": {
+    "project_number": "343718256878",
+    "project_id": "fire-71d96",
+    "storage_bucket": "fire-71d96.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343718256878:android:f0f7b000ae274fefecd3ff",
+        "android_client_info": {
+          "package_name": "com.example.demofire"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "343718256878-a1va3o5oemlrk0778vf6v79vg6p1lggj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.demofire",
+            "certificate_hash": "ec4d58c507c30c78e47a9a0784c2efbd17edd9e0"
+          }
+        },
+        {
+          "client_id": "343718256878-lphpftqp08rr9kklt2nbkhrphi0kh9cp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnpbQxf9pWuVGJE1xyReIU317n_xiHF-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "343718256878-6qd9och3k24fo85bcvtnl2hskq5em7sj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "343718256878-kds50fvfqtu16nsb4r5i1j183urtmesn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.koders"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343718256878:android:08092797bef2392cecd3ff",
+        "android_client_info": {
+          "package_name": "com.example.emailauthtest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "343718256878-qnvv61j69svs8ise54asa5g387isgcfj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.emailauthtest",
+            "certificate_hash": "ec4d58c507c30c78e47a9a0784c2efbd17edd9e0"
+          }
+        },
+        {
+          "client_id": "343718256878-lphpftqp08rr9kklt2nbkhrphi0kh9cp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnpbQxf9pWuVGJE1xyReIU317n_xiHF-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "343718256878-6qd9och3k24fo85bcvtnl2hskq5em7sj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "343718256878-kds50fvfqtu16nsb4r5i1j183urtmesn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.koders"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343718256878:android:c9ff05ecea15a65cecd3ff",
+        "android_client_info": {
+          "package_name": "com.example.firstdinamicproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "343718256878-lphpftqp08rr9kklt2nbkhrphi0kh9cp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnpbQxf9pWuVGJE1xyReIU317n_xiHF-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "343718256878-6qd9och3k24fo85bcvtnl2hskq5em7sj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "343718256878-kds50fvfqtu16nsb4r5i1j183urtmesn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.koders"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343718256878:android:f8c58af29e7f9966ecd3ff",
+        "android_client_info": {
+          "package_name": "com.example.googgleauthtest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "343718256878-6le4vn36rtn10cfb3p9ab6p5ee82n6ga.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.googgleauthtest",
+            "certificate_hash": "ec4d58c507c30c78e47a9a0784c2efbd17edd9e0"
+          }
+        },
+        {
+          "client_id": "343718256878-lphpftqp08rr9kklt2nbkhrphi0kh9cp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnpbQxf9pWuVGJE1xyReIU317n_xiHF-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "343718256878-6qd9och3k24fo85bcvtnl2hskq5em7sj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "343718256878-kds50fvfqtu16nsb4r5i1j183urtmesn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.koders"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343718256878:android:caacc78f6e6a83f7ecd3ff",
+        "android_client_info": {
+          "package_name": "com.example.koders"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "343718256878-lphpftqp08rr9kklt2nbkhrphi0kh9cp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnpbQxf9pWuVGJE1xyReIU317n_xiHF-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "343718256878-6qd9och3k24fo85bcvtnl2hskq5em7sj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "343718256878-kds50fvfqtu16nsb4r5i1j183urtmesn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.koders"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343718256878:android:8c3bae78304e5c4decd3ff",
+        "android_client_info": {
+          "package_name": "com.example.newfire"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "343718256878-lphpftqp08rr9kklt2nbkhrphi0kh9cp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnpbQxf9pWuVGJE1xyReIU317n_xiHF-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "343718256878-6qd9och3k24fo85bcvtnl2hskq5em7sj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "343718256878-kds50fvfqtu16nsb4r5i1j183urtmesn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.koders"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343718256878:android:9c92541b159eaa8decd3ff",
+        "android_client_info": {
+          "package_name": "com.example.phoneauth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "343718256878-7dhvo0438u2rkogqlec7jtdoa6ha7q5r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.phoneauth",
+            "certificate_hash": "ea5c1e5b7e8f7d70a89603aae4902aa8aced77db"
+          }
+        },
+        {
+          "client_id": "343718256878-lphpftqp08rr9kklt2nbkhrphi0kh9cp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnpbQxf9pWuVGJE1xyReIU317n_xiHF-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "343718256878-6qd9och3k24fo85bcvtnl2hskq5em7sj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "343718256878-kds50fvfqtu16nsb4r5i1j183urtmesn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.koders"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
